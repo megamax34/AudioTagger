@@ -1,0 +1,5 @@
+# Downloaded dependencies
+lib/
+
+# PowerShell temp files
+*.tmp
